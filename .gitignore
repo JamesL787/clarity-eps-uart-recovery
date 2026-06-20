@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.log
+*.bin
+*.hashes.txt
+*_probe.json
+flash_user_mat_readback.bin
+.DS_Store
